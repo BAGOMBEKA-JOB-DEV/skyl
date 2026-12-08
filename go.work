@@ -16,7 +16,7 @@
 // to 1.24 by the Anthropic SDK, and otel/ to 1.25 by the OpenTelemetry SDK.
 // Only contributors pay that — CI builds every module with GOWORK=off, and a
 // consumer of the library never sees this file.
-go 1.25.0
+go 1.26.0
 
 use (
 	.
